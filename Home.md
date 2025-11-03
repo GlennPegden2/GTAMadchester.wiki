@@ -4,7 +4,7 @@ Just as GTA Vice City took the feeling, the vibe, the music and folklore of earl
 
 Whilst this has been an idea as old as Vice City itself, it was seeing what Team FOLON did with Fallout London that made Glenn realise that with the right planning and the right team, the community could out high quality mods, and drove him to turn decades of lose notes (many written on paper) into a cohesive plan.
 
-The mod leans heavily on both the fictional GTA universe and fictionalising the real, imagined, misremembered, misreported and plainly made up events of the [Madchester Music](./Music) scene.
+The mod leans heavily on both the fictional GTA universe and fictionalising the real, imagined, misremembered, misreported and plainly made up events of the [Madchester Music](./Musical-Inspiration) scene.
 
 Events that inspired it
 
