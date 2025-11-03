@@ -11,7 +11,6 @@ Albany Primo / Primo Custom | Rover 800, Vauxhall Carlton | Boxy executive car, 
 Declasse Premier | Rover SD1 | Large fleet saloon, late 70s–80s design.
 Vapid Stanier / Stanier Estate | Ford Cortina Mk5 / Granada | Typical UK family or police car.
 Karin Intruder | Toyota Camry (1980s import) | Mid-size Japanese saloon gaining popularity in late 80s.
-Willard Faction | Ford LTD, classic American import | US-style luxury car, niche but realistic for rich UK criminals.
 Ubermacht Sentinel Classic | BMW E30 | European sedan, seen as a status car in the 1980s.
 
 2. Hot Hatches / Small Sports Cars
