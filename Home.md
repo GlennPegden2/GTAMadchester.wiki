@@ -21,4 +21,8 @@ Events that inspired it
 - The Bus Wars and the Magic "Party" Bus
 - The tech / hacking scene of the time (AoHP / Ocean)
 - The BBC Manchester / Granada Studios output
+
+If you are and experience mod developer, a survivor of the Madchester era, or just feel you have something to contribute, reach out to glenn@pegden.com
+
+
  
