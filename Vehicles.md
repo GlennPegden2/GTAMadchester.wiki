@@ -3,7 +3,7 @@ Vehicles are obviously the kind of thing you see on the road in the UK in the la
 Existing GTA models o include
 
 
-1. Everyday Street / Saloon Cars
+## 1. Everyday Street / Saloon Cars
 
 GTA Online Car | 1980s UK Equivalent | Notes
 -- | -- | --
@@ -15,7 +15,7 @@ Ubermacht Sentinel Classic | BMW E30 | European sedan, seen as a status car in t
 
 
 
-2. Hot Hatches / Small Sports Cars
+## 2. Hot Hatches / Small Sports Cars
 
 GTA Online Car | 1980s UK Equivalent | Notes
 -- | -- | --
@@ -27,20 +27,18 @@ Issi Classic | Ford Fiesta Mk2 | Subcompact, ubiquitous in UK towns.
 
 
 
-3. Classic Sports / Rally Cars
+## 3. Classic Sports / Rally Cars
 
 GTA Online Car | 1980s UK Equivalent / Inspiration | Notes
 -- | -- | --
 BF Injection | Ford RS200, Lancia 037 | Group B-style rally car. Boxy, aggressive, 80s rally feel.
 Lampadati Casco | Ferrari 308 / 328 | Italian exotic, 80s supercar styling.
-Vapid Dominator Classic | Ford Mustang / Mercury Cougar | US muscle cars imported to UK.
 Annis Elegy Retro Custom | Nissan Skyline R32 (early 90s, close to 80s style) | Japanese sports coupe, tuner culture.
-Declasse Vigero / Vigero ZX | Chevrolet Camaro (late 70s / early 80s) | Muscular coupe, street racing vibe.
 Ocelot F620 / F620 Cabrio | Jaguar XJS | 80s luxury British sports car.
+The Audi Quattro rally car
 
 
-
-4. Luxury / Executive Cars
+## 4. Luxury / Executive Cars
 
 GTA Online Car | 1980s UK Equivalent | Notes
 -- | -- | --
