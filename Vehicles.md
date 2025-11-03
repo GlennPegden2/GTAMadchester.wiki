@@ -15,6 +15,7 @@ Willard Faction | Ford LTD, classic American import | US-style luxury car, niche
 Ubermacht Sentinel Classic | BMW E30 | European sedan, seen as a status car in the 1980s.
 
 2. Hot Hatches / Small Sports Cars
+
 GTA Online Car | 1980s UK Equivalent | Notes
 -- | -- | --
 Dinka Jester Classic | Toyota MR2 AW11 | Small, sporty Japanese coupe.
