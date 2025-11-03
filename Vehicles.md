@@ -13,6 +13,8 @@ Vapid Stanier / Stanier Estate | Ford Cortina Mk5 / Granada | Typical UK family 
 Karin Intruder | Toyota Camry (1980s import) | Mid-size Japanese saloon gaining popularity in late 80s.
 Ubermacht Sentinel Classic | BMW E30 | European sedan, seen as a status car in the 1980s.
 
+
+
 2. Hot Hatches / Small Sports Cars
 
 GTA Online Car | 1980s UK Equivalent | Notes
@@ -22,6 +24,8 @@ Karin Futo / Futo GTX | Toyota Corolla AE86 | Street-racing classic, fits the tu
 Brioso 300 | Fiat Panda / Mini Cooper | Tiny city hatch, typical urban car.
 Blista Compact | Honda Civic (3rd gen) | Small, practical hatchback.
 Issi Classic | Ford Fiesta Mk2 | Subcompact, ubiquitous in UK towns.
+
+
 
 3. Classic Sports / Rally Cars
 
@@ -34,6 +38,8 @@ Annis Elegy Retro Custom | Nissan Skyline R32 (early 90s, close to 80s style) | 
 Declasse Vigero / Vigero ZX | Chevrolet Camaro (late 70s / early 80s) | Muscular coupe, street racing vibe.
 Ocelot F620 / F620 Cabrio | Jaguar XJS | 80s luxury British sports car.
 
+
+
 4. Luxury / Executive Cars
 
 GTA Online Car | 1980s UK Equivalent | Notes
@@ -43,6 +49,8 @@ Benefactor Schafter / Feltzer Classic | Mercedes-Benz W124 / 190E | German luxur
 Obey Tailgater / Tailgater S | Audi 100 / 200 | Late 80s European executive sedan.
 Lampadati Felon GT | Alfa Romeo GTV6 | Italian luxury coupe, available as high-end import.
 Albany Roosevelt | Cadillac Fleetwood | Classic American luxury import.
+
+
 
 5. Off-Road / Utility
 
