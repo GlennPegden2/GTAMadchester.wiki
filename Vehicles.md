@@ -3,66 +3,66 @@ Vehicles are obviously the kind of thing you see on the road in the UK in the la
 Existing GTA models o include
 
 
-## 1. Everyday Street / Saloon Cars
 
 GTA Online Car | 1980s UK Equivalent | Notes
 -- | -- | --
-Albany Primo / Primo Custom | Rover 800, Vauxhall Carlton | Boxy executive car, common on UK roads.
-Declasse Premier | Rover SD1 | Large fleet saloon, late 70s–80s design.
-Vapid Stanier / Stanier Estate | Ford Cortina Mk5 / Granada | Typical UK family or police car.
-Karin Intruder | Toyota Camry (1980s import) | Mid-size Japanese saloon gaining popularity in late 80s.
+Annis Elegy Retro Custom | Nissan Skyline R32 | Rare Import 
+Annis Euros X32 | Nissan 300ZX | Rare Import 
+Annis Hellion | Nissan Patrol |  
+Annis Remus| Nissan Silvia |  
+Annis Savestra | Mazda Savanna/RX (late 70s)  |  
+Benefactor Glendale | Mercedes W123 
+Benefactor Vorschlaghammer | Mercedes W124 (AMG Hammer)
+BF Club | VW Gold Mk I | 
+BF Weevil | VW Beetle | 
+Canis Bodhi  | Land Rover Series III / Defender | Rural / off-road vehicle, widely used.
+Canis Kalahari | Mini Moke | Rare but did exist
+Declasse Burrito | Could pass for a Transit at a push | 
+Declasse Vigero | Could pass for a Capri at a push | 
+Dinka Blista Compact | Honda CR-X  | 
+Dinka Hakumi | Honda Accord / Prelude  | 
+Dinka Postlude | Honda Prelude | 
+Enus Stafford | Rolls Royce Silver Cloud |
+Enus Super Diamon | Rolls Royce Phantom | Ok, it's a newer model than the Phantom available in 1990.
+Grotti Brioso 300 | Fiat 500 | 
+Grotti Brioso 300 Widebody | Fiat 500 | 
+Grotti GT500 | Ferrari 250 | 
+Grotti Turismo Classic | Ferrari F40 | 
+Karin 190z | Nissan Fairlady Z / Toyta 2000GT | rare import
+Karin Calico GTF | Toyota Celica GT-Four | rare import
+Karin Futo / Futo GTX | Toyota Corolla AE86 | 
+Karin Previon | Toyota Soarer | Rare but possible
+Karin Rebel | Toyota Hilux / Mitsubishi L200 | Pickup truck for rural UK, imports gaining traction.
+Karin Sultan Classic | Toyota Subaru Imprezza | Slightly outside window (1992)
+Karin Sultan RS Classic | Toyota Subaru Imprezza WRX | Slightly outside window (1993)
+Lampadati Casco | Maserati 3500 GT | Italian exotic, 80s supercar styling.
+Lampadati Michelli GT | Alfa Rome Giulla Sprint GTV | Possible rare import
+Lampadati Pigalle | Citroen SM | 
+Lampadati Tropos Rallye | Lancia Stratos HF | 
+Obey Tailgater / Tailgater S | Audi 100 / 200 | Late 80s European executive sedan.
+Obey Omnis | Quattro S1 | 
+Ocelot Ardent | Lotus Esprit | 
+Ocelot Swinger | Jaguar XJ13 | 
+Pister Retro Custom | Porsche 930
 Ubermacht Sentinel Classic | BMW E30 | European sedan, seen as a status car in the 1980s.
+Vapid Stanier / Stanier Estate | Ford Cortina Mk5 / Granada | Typical UK family or police car.
+Vapid Retinue | Ford Escort Mk I |
+Vapid Retinue | Ford Escort Mk II |
+Vapid Retinue | Ford Escort Mk II |
+Vapid Speedo | Could pass for a Ford Transit |
+Vapid Steed | Could pass for a Luton Van |
+Vapid Uranus LozSpeed | Sierra Cossie |
+Vulcar Nebular Turbo | Volvo 242 !
+Vulcar Warrener | Volvo 144 | 
+Weeny Issi Classic | Mini | 
+Weeny Dynasty | Morris Oxford | 
 
 
-
-## 2. Hot Hatches / Small Sports Cars
-
-GTA Online Car | 1980s UK Equivalent | Notes
--- | -- | --
-Dinka Jester Classic | Toyota MR2 AW11 | Small, sporty Japanese coupe.
-Karin Futo / Futo GTX | Toyota Corolla AE86 | Street-racing classic, fits the tuner/enthusiast scene.
-Brioso 300 | Fiat Panda / Mini Cooper | Tiny city hatch, typical urban car.
-Blista Compact | Honda Civic (3rd gen) | Small, practical hatchback.
-Issi Classic | Ford Fiesta Mk2 | Subcompact, ubiquitous in UK towns.
-
-
-
-## 3. Classic Sports / Rally Cars
-
-GTA Online Car | 1980s UK Equivalent / Inspiration | Notes
--- | -- | --
-BF Injection | Ford RS200, Lancia 037 | Group B-style rally car. Boxy, aggressive, 80s rally feel.
-Lampadati Casco | Ferrari 308 / 328 | Italian exotic, 80s supercar styling.
-Annis Elegy Retro Custom | Nissan Skyline R32 (early 90s, close to 80s style) | Japanese sports coupe, tuner culture.
-Ocelot F620 / F620 Cabrio | Jaguar XJS | 80s luxury British sports car.
 The Audi Quattro rally car
 
 
-## 4. Luxury / Executive Cars
 
-GTA Online Car | 1980s UK Equivalent | Notes
--- | -- | --
-Enus Huntley / Huntley S | Jaguar XJ (Series III or XJ40) | Luxury British executive car.
-Benefactor Schafter / Feltzer Classic | Mercedes-Benz W124 / 190E | German luxury import, popular in London.
-Obey Tailgater / Tailgater S | Audi 100 / 200 | Late 80s European executive sedan.
-Lampadati Felon GT | Alfa Romeo GTV6 | Italian luxury coupe, available as high-end import.
-Albany Roosevelt | Cadillac Fleetwood | Classic American luxury import.
-
-
-
-5. Off-Road / Utility
-
-GTA Online Car | 1980s UK Equivalent | Notes
--- | -- | --
-Canis Bodhi / Bodhi 4x4 | Land Rover Series III / Defender | Rural / off-road vehicle, widely used.
-Canis Mesa / Mesa Grande | Jeep Cherokee / early 4x4s | Rare but plausible as imported utility vehicles.
-BF Weevil / Buggy | VW Beetle / Dune buggy | Fun, light off-roader, could fit coastal or rally environments.
-Karin Rebel / Rebel Custom | Toyota Hilux / Mitsubishi L200 | Pickup truck for rural UK, imports gaining traction.
-Mammoth Patriot Classic | Hummer H1 (as luxury 80s military-style import) | Exotic, fits criminal or military parody context.
-
-
-
-New ideas to add
+## New ideas to add
 
 Transit Van
 Minibus
