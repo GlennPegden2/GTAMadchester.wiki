@@ -1,0 +1,20 @@
+## Overview:
+
+## Themes: 
+
+* The East Lancs Wharehouse Raves
+
+Nods: Unit 7, The rocking van, Hardcore Uproar, Boomtown, Preston Bob, DJ Welly, Sett End. Pirate Radio. 
+
+## Purpose
+
+Introduce Gary. Set him up as a young working-class Northern with an entrepreneurial spirit, very much from Grimscar not nearby Millcaster.
+
+
+Sub Missions 
+
+* Venue: Find and break in.
+* Power: Mini game (see High on Hope promo visuals for stealing power)
+* Sourcing the gear (see High on Hope promo)
+* Promo: Grafitti, glyers
+* Lead the convoy, lose the dibble
