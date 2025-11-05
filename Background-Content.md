@@ -1,3 +1,9 @@
 Keep in mind that this is a FICTIONALISED version INSPIRED by real event, but understanding those real events helps, so here is a playlist of YouTube content, contemporary or more recent, covering the events around Manchester the mod is set in. 
 
 https://www.youtube.com/playlist?list=PLFzeXlOGjJtOP7TDlFuktBC-3Gxn0GPOJ
+
+Stuff not on YouTube 
+
+* [24hr Party People](https://www.imdb.com/title/tt0274309/) - Especially the commentaries on the steelbook edition (with Hooky, Rowetta, Vinni Riley are loads more). There is a separate Wilson one [here](https://www.youtube.com/watch?v=c86cj_nRYOc)
+* [Control](https://www.imdb.com/title/tt0421082/?ref_=fn_t_1) (set before the mod, but relevent history
+* [Spike Island](https://www.imdb.com/title/tt1827579/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_spike%2520island) - Happened outside Manchester, but a pivotal part of it's hostory
