@@ -3,8 +3,8 @@ Fictional Name | Real Name | Pics | Notes
 Maisonette | The Hacienda | ![Hacienda Exterior](https://www.nme.com/wp-content/uploads/2016/09/Hacienda02PA260412.jpg) | A nod needs to be made to the fact Gay Tony named one of HIS clubs Masionette, which is ironic as it was styled on Tony's version of Studio 54 in Liberty City.
 Weirdpath Prison | Strangeways Prison | ![Strangeway front gate](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Strangeways-geograph-4634562-by-Peter-McDermott.jpg/2880px-Strangeways-geograph-4634562-by-Peter-McDermott.jpg) ![Arial](https://www.telegraph.co.uk/content/dam/news/2024/05/27/TELEMMGLPICT000379023394_17168383834100_trans_NvBQzQNjv4BqMN5csm4pVABgsgmM1fiIiv4Xpit_DMGvdp2n7FDd82k.jpeg?impolicy=OG-Standard)| We *NEED* a better name
 Damon's Bizarre | Affleck's Palace | ![alt](https://upload.wikimedia.org/wikipedia/commons/f/f1/Afflecks_with_the_Tib_Street_Horn_in_Manchester%27s_Northern_Quarter%2C_England_%28cropped%29.jpg) ![alt](https://manchester.newmindmedia.com/wsimgs/Afflecks_Sep2021_JodyHartley_HiR_2__2015450371.jpg) ![alt](https://offloadmedia.feverup.com/secretmanchester.com/wp-content/uploads/2020/09/19143450/2833889928_48e180a830_c.jpg)  | 
-ThreeEx Arena | NYNEX Arena | |  Now better known as the MEN Arena, Manchester Arena or AO Arena
-Wet Pub | Dry Bar | |  
+ThreeEx Arena | NYNEX Arena |  ![alt](https://upload.wikimedia.org/wikipedia/commons/6/6f/Manchester_Arena_exterior%2C_%283%29_May19.jpg)|  Now better known as the MEN Arena, Manchester Arena or AO Arena
+W.E.T. Pub | Dry Bar |  ![alt](https://c8.alamy.com/comp/C61N9H/back-door-dry201-bar-in-manchester-uk-C61N9H.jpg)|  DRY 201 / FAC 201
 Cambridge Street  | Oxford Road | |
 Wilson Green | Owen's Park | |
  | Arndale Centre | |
@@ -12,13 +12,15 @@ Wilson Green | Owen's Park | |
  | Press Club | |
 Scientology Offices | Epsilon Offices | |
  | GMex | |
-Saltwater Games | Ocean Software Offices | |
-Canal Passage | Canal Street |  | Obviously somebody has defaced the C on the street sign
-Boom 251 Office | Factory Records Office (FAC 251) | | 
-Sierra Studsos | Granada Studios  | | TV Studios and backlot tour
+Saltwater Games | Ocean Software Offices | ![alt](https://images.timeextension.com/770bd755f06c0/the-exterior-of-the-friends-meeting-house-hasnt-changed-much-over-the-years.large.jpg) |
+Canal Passage | Canal Street | ![alt](https://i2-prod.manchestereveningnews.co.uk/article27569795.ece/ALTERNATES/s1200c/0_Canal-Street-Manchester.jpg) | Obviously somebody has defaced the C on the street sign
+Boom 251 Office | Factory Records Office (FAC 251) |  ![alt](http://factoryrecords.org/images/fac251_exterior_happy_mondays_posters_640.jpg)| 
+Sierra Studsos | Granada Studios  |  ![alt](https://upload.wikimedia.org/wikipedia/commons/7/7d/Granada_TV.jpg)| TV Studios and backlot tour
 Branckendale Estate | Multiple rough estates | | A mixture of Moss Side, Cheetham Hill, Hulme Crecent and the fictional Chatsworth Estate
-Swaying Kilt | Swinging Sporan |  |
- | Boardwalk | |
+Swaying Kilt | Swinging Sporan | ![alt](https://manchesterestatepubs.wordpress.com/wp-content/uploads/2016/01/swinging-sporran.jpg) |
+ | Boardwalk | ![alt](https://i2-prod.manchestereveningnews.co.uk/article24112081.ece/ALTERNATES/s615b/2_h_01671655.jpg) |
  | International | | 
  | Lass O Gowrie | |
  | Jabez Clegg |  |
+Perestroika Records | Eastern Bloc Records |  | Back then it was inside Afflecks, not on Stevenson's Square
+Molly Metal Universe | Jilly's Rock World | ![alt](https://assets.confidentials.com/uploads/imported/i/O6Q/7K0G_H.jpg) |
