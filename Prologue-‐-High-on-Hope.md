@@ -18,6 +18,7 @@
 * Sett End
 * Pirate Radio. 
 * The Blackburn Self-Help Group
+* Sett End & C'est La Vies
 
 ## Purpose
 
