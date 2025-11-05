@@ -15,7 +15,7 @@ Benefactor Glendale | Mercedes W123
 Benefactor Vorschlaghammer | Mercedes W124 (AMG Hammer)
 BF Club | VW Gold Mk I | 
 BF Weevil | VW Beetle | 
-Canis Bodhi  | Land Rover Series III / Defender | Rural / off-road vehicle, widely used.
+Canis Bodhi  | Land Rover Series III / Defender | 
 Canis Kalahari | Mini Moke | Rare but did exist
 Declasse Burrito | Could pass for a Transit at a push | 
 Declasse Vigero | Could pass for a Capri at a push | 
@@ -32,20 +32,19 @@ Karin 190z | Nissan Fairlady Z / Toyta 2000GT | rare import
 Karin Calico GTF | Toyota Celica GT-Four | rare import
 Karin Futo / Futo GTX | Toyota Corolla AE86 | 
 Karin Previon | Toyota Soarer | Rare but possible
-Karin Rebel | Toyota Hilux / Mitsubishi L200 | Pickup truck for rural UK, imports gaining traction.
+Karin Rebel | Toyota Hilux / Mitsubishi L200 | 
 Karin Sultan Classic | Toyota Subaru Imprezza | Slightly outside window (1992)
 Karin Sultan RS Classic | Toyota Subaru Imprezza WRX | Slightly outside window (1993)
-Lampadati Casco | Maserati 3500 GT | Italian exotic, 80s supercar styling.
+Lampadati Casco | Maserati 3500 GT | 
 Lampadati Michelli GT | Alfa Rome Giulla Sprint GTV | Possible rare import
 Lampadati Pigalle | Citroen SM | 
 Lampadati Tropos Rallye | Lancia Stratos HF | 
-Obey Tailgater / Tailgater S | Audi 100 / 200 | Late 80s European executive sedan.
 Obey Omnis | Quattro S1 | 
 Ocelot Ardent | Lotus Esprit | 
 Ocelot Swinger | Jaguar XJ13 | 
 Pister Retro Custom | Porsche 930
-Ubermacht Sentinel Classic | BMW E30 | European sedan, seen as a status car in the 1980s.
-Vapid Stanier / Stanier Estate | Ford Cortina Mk5 / Granada | Typical UK family or police car.
+Ubermacht Sentinel Classic | BMW E30 | 
+Vapid Stanier / Stanier Estate | Ford Cortina Mk5 / Granada | At a push. Not that keen, looks too American
 Vapid Retinue | Ford Escort Mk I |
 Vapid Retinue | Ford Escort Mk II |
 Vapid Retinue | Ford Escort Mk II |
@@ -58,12 +57,13 @@ Weeny Issi Classic | Mini |
 Weeny Dynasty | Morris Oxford | 
 
 
-The Audi Quattro rally car
-
-
-
 ## New ideas to add
 
-Transit Van
-Minibus
-Mk II Jag (Hooky and possibly Tony Wilson)
+1980s Car | Notes
+
+-- | --
+Transit Van |
+Minibus |
+Mk II Jag (Hooky and possibly Tony Wilson) |
+Milk Float
+Ice Cream Van
