@@ -30,3 +30,7 @@ Introduce Gary. Set him up as a young working-class Northern with an entrepreneu
 * Sourcing the gear (see High on Hope promo)
 * Promo: Grafitti, glyers
 * Lead the convoy, lose the dibble
+
+## References
+
+* https://britishculturearchive.co.uk/photos-of-the-blackburn-warehouse-acid-house-parties-raves-1980s/
