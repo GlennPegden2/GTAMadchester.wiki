@@ -6,6 +6,6 @@
 
 Accepted conciets
 
-* This isn't historically accurate.
+* This isn't historically accurate. It's about the vibe and the folklore.
 * As attributed to Wilson (via 24hr Party People) "print the myth"
 * Many characters are amalgamations, whilst Terry Walker is obviously based on Tony Wilson, it's also Rob Grettan, Alan Erasmus, Richard Madel.  Similarly the journalist is a mixture of Paul Madley, Jon Robb, Terry Christian and others. 
