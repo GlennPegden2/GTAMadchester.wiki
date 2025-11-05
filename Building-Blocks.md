@@ -3,8 +3,9 @@
 * Anachronisms are allowed (within reason) where it benefits the game
 * All characters and storlines are inspired retellings focusing on the vibe and the folklore, rather than being truth and accurate retellings.
 * Interacts with the existing GTA universe in a fan-fic non-canon way (i.e. Gurning Chimps and Kent Paul exist in our universe).
+* Geographically, Nothing outside the Mancunian Way (though the Blackburn Rave Prologue may be to be a North Yankton style cut-out)
 
-Accepted conciets
+Accepted conceits
 
 * This isn't historically accurate. It's about the vibe and the folklore.
 * As attributed to Wilson (via 24hr Party People) "print the myth"
