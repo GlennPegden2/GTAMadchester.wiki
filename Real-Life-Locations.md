@@ -7,20 +7,20 @@ ThreeEx Arena | NYNEX Arena |  ![alt](https://upload.wikimedia.org/wikipedia/com
 W.E.T. Pub | Dry Bar |  ![alt](https://c8.alamy.com/comp/C61N9H/back-door-dry201-bar-in-manchester-uk-C61N9H.jpg)|  DRY 201 / FAC 201
 Cambridge Street  | Oxford Road | |
 Wilson Green | Owen's Park | |
- | Arndale Centre | |
- | Victoria Station | |
- | Press Club | |
+TBD | Arndale Centre | |
+TBD | Victoria Station | |
+TBD | Press Club | |
 Scientology Offices | Epsilon Offices | |
- | GMex | |
+TBD | GMex | |
 Saltwater Games | Ocean Software Offices | ![alt](https://images.timeextension.com/770bd755f06c0/the-exterior-of-the-friends-meeting-house-hasnt-changed-much-over-the-years.large.jpg) |
 Canal Passage | Canal Street | ![alt](https://i2-prod.manchestereveningnews.co.uk/article27569795.ece/ALTERNATES/s1200c/0_Canal-Street-Manchester.jpg) | Obviously somebody has defaced the C on the street sign
 Boom 251 Office | Factory Records Office (FAC 251) |  ![alt](http://factoryrecords.org/images/fac251_exterior_happy_mondays_posters_640.jpg)| 
 Sierra Studsos | Granada Studios  |  ![alt](https://upload.wikimedia.org/wikipedia/commons/7/7d/Granada_TV.jpg)| TV Studios and backlot tour
 Branckendale Estate | Multiple rough estates | | A mixture of Moss Side, Cheetham Hill, Hulme Crecent and the fictional Chatsworth Estate
 Swaying Kilt | Swinging Sporan | ![alt](https://manchesterestatepubs.wordpress.com/wp-content/uploads/2016/01/swinging-sporran.jpg) |
- | Boardwalk |  ![alt](https://i2-prod.manchestereveningnews.co.uk/article24112081.ece/ALTERNATES/s615b/2_h_01671655.jpg) |
- | International | ![alt](https://www.sproutology.co.uk/wp-content/uploads/2014/09/manchester-international.jpg) | 
- | Lass O Gowrie | |
- | Jabez Clegg |  |
+TBD | Boardwalk |  ![alt](https://i2-prod.manchestereveningnews.co.uk/article24112081.ece/ALTERNATES/s615b/2_h_01671655.jpg) |
+TBD | International | ![alt](https://www.sproutology.co.uk/wp-content/uploads/2014/09/manchester-international.jpg) | 
+TBD | Lass O'Gowrie | |
+TBD | Jabez Clegg |  |
 Perestroika Records | Eastern Bloc Records |  | Back then it was inside Afflecks, not on Stevenson's Square
 Molly Metal Universe | Jilly's Rock World | ![alt](https://assets.confidentials.com/uploads/imported/i/O6Q/7K0G_H.jpg) |
