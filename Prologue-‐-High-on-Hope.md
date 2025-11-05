@@ -34,3 +34,4 @@ Introduce Gary. Set him up as a young working-class Northern with an entrepreneu
 ## References
 
 * https://britishculturearchive.co.uk/photos-of-the-blackburn-warehouse-acid-house-parties-raves-1980s/
+* https://iumag.co.uk/the-blackburn-warehouse-parties-1989-1990-ewood-mill/
