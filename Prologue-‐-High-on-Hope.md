@@ -5,7 +5,7 @@
 
 ## Themes: 
 
-* The East Lancs Wharehouse Raves
+* The East Lancs Warehouse Raves
 
 ## Nods: 
 
@@ -17,6 +17,7 @@
 * DJ Welly
 * Sett End
 * Pirate Radio. 
+* The Blackburn Self-Help Group
 
 ## Purpose
 
