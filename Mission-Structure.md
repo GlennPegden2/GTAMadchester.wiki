@@ -1,7 +1,7 @@
 # Mission Structure
 
 ## Into 
-* Prologue - High on Hope. Introduce Gary
+* [Prologue - High on Hope](Prologue-‐-High-on-Hope)
 * Intro - Weirdpaths Riot. Introduce "sidekick", then Terry at the end, police antagonist (Anderson). 
 
 ## Act 1
