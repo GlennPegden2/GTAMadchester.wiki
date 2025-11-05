@@ -23,7 +23,7 @@
 Introduce Gary. Set him up as a young working-class Northern with an entrepreneurial spirit, very much from Grimscar not nearby Millcaster.
 
 
-Sub Missions 
+## Sub Missions 
 
 * Venue: Find and break in.
 * Power: Mini game (see High on Hope promo visuals for stealing power)
