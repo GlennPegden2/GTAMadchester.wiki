@@ -60,7 +60,6 @@ Weeny Dynasty | Morris Oxford |
 ## New ideas to add
 
 1980s Car | Notes
-
 -- | --
 Transit Van |
 Minibus |
