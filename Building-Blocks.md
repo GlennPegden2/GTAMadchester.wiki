@@ -15,3 +15,5 @@ Accepted conceits
 * * The Blackburn Raves were 89-90, but which time the Hac was well established.
 * * Manto didn't open until after the Second Summer of Love. 
 * * Strangeways Riots were 1990, well after the Hac was established.
+* To give us an antagonist, Anderson has become a general bad cop, a grotesque characture of an already unpleasnat man. Virtually all of the story around him is fiction and just there for the benefit of a storyline.
+* The gangs of Gunchester were very real but the main Chatsworth Gang are fictional
