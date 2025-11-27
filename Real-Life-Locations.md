@@ -7,7 +7,7 @@ ThreeEx Arena | NYNEX Arena |  ![alt](https://upload.wikimedia.org/wikipedia/com
 W.E.T. Pub | Dry Bar | Front ![alt](https://www.e-architect.com/images/jpgs/manchester/dry_bar_201_aw170410.jpg) ![alt](https://www.mdmarchive.co.uk/gfx/35879/HiRes-1.jpg) Back  ![alt](https://c8.alamy.com/comp/C61N9H/back-door-dry201-bar-in-manchester-uk-C61N9H.jpg)  |  DRY 201 / FAC 201.
 Cambridge Street  | Oxford Road | ![alt](https://i.redd.it/fvge6buslvo51.jpg)| The main artery between the city centre and the student area.  Location of Bus Wars
 Wilson Green | Owen's Park | ![alt](https://github.com/user-attachments/assets/1ae46fd3-d700-4101-9d2b-fbc43955030b) |
-Milton Street | Oldham Street | | Home of W.E.T and Damon's. 
+Milton Street | Oldham Street | ![alt](https://i2-prod.liverpoolecho.co.uk/incoming/article26903220.ece/ALTERNATES/s1227b/2_Oldham-Street-in-1988bjfif.jpg)| Home of W.E.T and Damon's. More picks [here)[https://www.manchestereveningnews.co.uk/news/nostalgia/gallery/manchester-oldham-street-arndale-changes-26902228]
 TBD | Arndale Centre | |
 TBD | Victoria Station | |
 TBD | Press Club | |
