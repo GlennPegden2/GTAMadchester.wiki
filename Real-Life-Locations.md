@@ -11,7 +11,7 @@ Milton Street | Oldham Street | ![alt](https://i2-prod.liverpoolecho.co.uk/incom
 TBD | Arndale Centre | ![](https://ilovemanchester.com/wp-content/uploads/2019/05/Manchester-arndale001-1980s-exterior.jpg) | More at [here](https://ilovemanchester.com/40-years-of-manchester-arndale-how-the-iconic-shopping-centre-has-changed-from-the-70s-80s-90s-to-now)
 TBD | Victoria Station | |
 TBD | Press Club | ![](https://i2-prod.manchestereveningnews.co.uk/article15006185.ece/ALTERNATES/s1200b/4_Press-Club-Manchester-Latest-incident-on-June-18.jpg) ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqv0BPos6T_cVpTtCVZ0MLaKQRYn2h_OsdFFhS2ApGxU1ef7zoBdxk1FNY-9AOpt5DAoTxaMzktWjjSYK9V9NOmzidfhv3FLh4-uxjl5KweqRPYuP4QdOtGWMkqtkFoTzTgOwLwhiUIIOa/s1600/Press+Club.jpg) | No known pics of the interior
-Scientology Offices | Epsilon Offices | |
+Scientology Offices | Epsilon Offices | ![](https://upload.wikimedia.org/wikipedia/commons/b/b5/Scientology_manchester_1.jpg) | OpChanology Event?
 TBD | GMex | |
 Saltwater Games | Ocean Software Offices | ![alt](https://images.timeextension.com/770bd755f06c0/the-exterior-of-the-friends-meeting-house-hasnt-changed-much-over-the-years.large.jpg) |
 Canal Passage | Canal Street | ![alt](https://i2-prod.manchestereveningnews.co.uk/article27569795.ece/ALTERNATES/s1200c/0_Canal-Street-Manchester.jpg) | Obviously somebody has defaced the C on the street sign
