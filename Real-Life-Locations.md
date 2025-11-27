@@ -8,7 +8,7 @@ W.E.T. Pub | Dry Bar | Front ![alt](https://www.e-architect.com/images/jpgs/manc
 Cambridge Street  | Oxford Road | ![alt](https://i.redd.it/fvge6buslvo51.jpg)| The main artery between the city centre and the student area.  Location of Bus Wars
 Wilson Green | Owen's Park | ![alt](https://github.com/user-attachments/assets/1ae46fd3-d700-4101-9d2b-fbc43955030b) |
 Milton Street | Oldham Street | ![alt](https://i2-prod.liverpoolecho.co.uk/incoming/article26903220.ece/ALTERNATES/s1227b/2_Oldham-Street-in-1988bjfif.jpg)| Home of W.E.T and Damon's. More picks [here](https://www.manchestereveningnews.co.uk/news/nostalgia/gallery/manchester-oldham-street-arndale-changes-26902228)
-TBD | Arndale Centre | |
+TBD | Arndale Centre | ![](https://ilovemanchester.com/wp-content/uploads/2019/05/Manchester-arndale001-1980s-exterior.jpg) | More at [here](https://ilovemanchester.com/40-years-of-manchester-arndale-how-the-iconic-shopping-centre-has-changed-from-the-70s-80s-90s-to-now)
 TBD | Victoria Station | |
 TBD | Press Club | |
 Scientology Offices | Epsilon Offices | |
