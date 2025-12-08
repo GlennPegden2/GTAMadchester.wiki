@@ -22,6 +22,8 @@ Events that inspired it
 - The tech / hacking scene of the time (AoHP / Ocean)
 - The BBC Manchester / Granada Studios output
 
+As the mod heavily leans on the events of late 90s Manchester, part of the fun of developing this mod is reliving the stories during our research, so we'll be sharing a lot of the the resources we've used and stories we're retelling on this wiki.
+
 If you are and experience mod developer, a survivor of the Madchester era, or just feel you have something to contribute, reach out to glenn@pegden.com
 
 
