@@ -8,8 +8,8 @@ https://www.youtube.com/playlist?list=PLFzeXlOGjJtOP7TDlFuktBC-3Gxn0GPOJ
 
 Other Playlists
 
-- (Terry Christian's Culture Bunker)[https://www.youtube.com/@ManchesterCultureBunker]
-- (Manchester Scene Stories)[https://www.youtube.com/@MCRSceneStories]
+- [Terry Christian's Culture Bunker](https://www.youtube.com/@ManchesterCultureBunker)
+- [Manchester Scene Stories](https://www.youtube.com/@MCRSceneStories)
 
 # Stuff not on YouTube 
 
@@ -25,4 +25,4 @@ Other Playlists
 
 ### Websites
 
-- The cheekily named but excellent (MDMArchive)[https://www.mdmarchive.co.uk/]
+- The cheekily named but excellent [MDMArchive](https://www.mdmarchive.co.uk/)
