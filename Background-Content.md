@@ -30,5 +30,5 @@ Other Playlists
 ### Books
 
 Just some of the books we’ve read in building this thing!
-(https://github.com/user-attachments/assets/541f7cce-878c-433e-97ef-f1d197f89713)
+![](https://github.com/user-attachments/assets/541f7cce-878c-433e-97ef-f1d197f89713)
 
