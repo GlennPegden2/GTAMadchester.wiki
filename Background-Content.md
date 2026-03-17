@@ -23,6 +23,10 @@ Other Playlists
 
 * [Preston Bob footage of Blackburn Raves](https://www.facebook.com/acidhouseexperience/videos/northern-rave-scene-1989-blackburn-lancashire/1810280205649819/)
 
+### Audio
+
+* [BBC Sounds - The rise and fall of Madchester](https://www.bbc.co.uk/programmes/m002ssq4)
+
 ### Websites
 
 - The cheekily named but excellent [MDMArchive](https://www.mdmarchive.co.uk/)
